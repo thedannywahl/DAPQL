@@ -1,0 +1,1 @@
+List all users who have not participated in any Canvas activity in the last 7 days. Exclude

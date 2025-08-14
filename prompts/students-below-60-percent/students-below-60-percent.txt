@@ -1,0 +1,1 @@
+List all students who currently have less than 60% as their overall course score. Include student name, course name, and percent score. Only include active

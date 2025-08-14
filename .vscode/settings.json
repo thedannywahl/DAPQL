@@ -1,0 +1,8 @@
+{
+  // Stop auto-invoking @workspace and commands like /new
+  "chat.detectParticipant.enabled": false,
+  // Ensure fully non-agentic behavior in this repo (no auto tool use)
+  "chat.agent.enabled": false,
+  // Keep using your repo’s Copilot instruction files
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true
+}
